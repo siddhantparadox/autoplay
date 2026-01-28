@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder checkout
+        run: echo "checkout placeholder"
+      - name: Lint (placeholder)
+        run: echo "lint placeholder"
+      - name: Test (placeholder)
+        run: echo "test placeholder"
+      - name: Build (placeholder)
+        run: echo "build placeholder"
